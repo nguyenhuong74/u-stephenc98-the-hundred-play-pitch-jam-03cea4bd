@@ -1,0 +1,11 @@
+{
+  "description": "Four-line game pitch for The Hundred-Play Pitch Jam (make.fun)",
+  "license": "MIT",
+  "main": "main.ts",
+  "name": "u-stephenc98-the-hundred-play-pitch-jam-03cea4bd",
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "version": "1.0.0",
+  "type": "module"
+}
